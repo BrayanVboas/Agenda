@@ -24,4 +24,4 @@ Sistema web de gerenciamento de contatos desenvolvido em PHP e MySQL.
 
 - CSS3
 
-BOOTSTRAP
+- BOOTSTRAP
