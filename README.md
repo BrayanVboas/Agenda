@@ -1,27 +1,27 @@
-Agenda de Contatos
+# Agenda de Contatos
 
 Sistema web de gerenciamento de contatos desenvolvido em PHP e MySQL.
 
-Funcionalidades
+# Funcionalidades
 
-Cadastrar contatos.
+- Cadastrar contatos.
 
-Listar contatos cadastrados.
+- Listar contatos cadastrados.
 
-Visualizar informações dos contatos.
+- Visualizar informações dos contatos.
 
-Editar contatos.
+- Editar contatos.
 
-Excluir contatos.
+- Excluir contatos.
 
-Tecnologias utilizadas
+# Tecnologias utilizadas
 
-PHP
+- PHP
 
-MySQL
+- MySQL
 
-HTML5
+- HTML5
 
-CSS3
+- CSS3
 
-BOOTSTRAP
+- BOOTSTRAP
